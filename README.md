@@ -12,12 +12,6 @@ A photoshop web app deployed in streamlit having various filters and image proce
 
 
 
-## Authors
-
-- [Ashwin V](https://github.com/ashwinn-v)
-- [Devagopal AM](https://github.com/Devagopal42)
-- [Vishal Menon](https://github.com/Caster12)
-
 ## Table of contents
 - [Features](#Features)
 - [Installation](#Installation-steps)
